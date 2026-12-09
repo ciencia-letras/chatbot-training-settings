@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+# GENERATED from cel-tool.json. Copyright (c) 2026 Ciência e Letras — Formação Especializada, Lda.
+message: "If you use this tool, please cite it as below. Se usar esta ferramenta, cite-a como indicado abaixo."
+type: software
+title: "Where to turn off training in each chatbot"
+abstract: "Where each chatbot (ChatGPT, Gemini, Copilot, Claude and Vibe) lets you stop your conversations being used to train its models, what the setting does and does not do, with official sources and the date each row was checked. Updated when the tools change."
+authors:
+  - given-names: "Mariana"
+    family-names: "Canelas-Pais"
+    orcid: "https://orcid.org/0000-0002-6487-313X"
+    affiliation: "Ciência e Letras — Formação Especializada, Lda."
+version: "1.0.0"
+date-released: 2026-12-09
+url: "https://ciencia-letras.github.io/chatbot-training-settings/"
+repository-code: "https://github.com/ciencia-letras/chatbot-training-settings"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - "generative AI"
+  - "chatbots"
+  - "privacy"
+  - "data protection"
+  - "model training"
+  - "AI literacy"
+  - "open educational resources"

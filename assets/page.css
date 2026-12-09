@@ -1,0 +1,31 @@
+.stamp { color: var(--ink2); font-size: 14.5px; margin: -6px 0 0; }
+h2.sec { font-size: 22px; margin: 34px 0 12px; }
+.nopad { padding: 0; overflow: hidden; }
+.nowrap { white-space: nowrap; }
+.crumbs { display: inline-flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; }
+.crumbs span { background: var(--bg); border: 1px solid var(--grid); border-radius: 6px; padding: 1px 7px; font-size: 13.5px; }
+.crumbs i { font-style: normal; color: var(--ink3); }
+.dh { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 14px; }
+.dh h3 { margin: 0; font-size: 24px; }
+.kv { display: grid; grid-template-columns: 200px 1fr; gap: 10px 18px; margin: 18px 0; }
+.kv dt { font-weight: 700; color: var(--ink2); font-size: 14px; }
+.kv dd { margin: 0; }
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.shots figure { margin: 0; }
+.shots img { width: 100%; height: auto; border: 1px solid var(--grid); border-radius: 8px; background: #fff; }
+.shots figcaption { font-size: 13px; color: var(--ink2); margin-top: 6px; }
+.src blockquote { margin: 4px 0 10px; padding-left: 10px; border-left: 3px solid var(--grid); color: var(--ink2); font-size: 14px; }
+#lim li, #chg li { margin: 6px 0; }
+@media (max-width: 640px) { .kv { grid-template-columns: 1fr; gap: 4px; } .kv dd { margin-bottom: 10px; } .tbl { font-size: 13.5px; } }
+.small{font-size:13px}
+tr.go { cursor: pointer; }
+tr.go:hover td, tr.go:focus td { background: var(--bg); }
+.see { display: block; margin-top: 6px; font-weight: 700; color: var(--point); font-size: 13.5px; }
+.pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 14px; }
+.pills .pill { border-radius: 999px; padding: 7px 16px; font-weight: 700; }
+.pills .pill[aria-selected="true"] { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+#det { scroll-margin-top: 80px; }
+#tabs { scroll-margin-top: 80px; }
+
+/* More air between the last link and the note line (Mariana, 09/12/2026) */
+.cel-aside .cel-links + .cel-note, .cel-aside .cel-note { margin-top: 26px; padding-top: 14px; }

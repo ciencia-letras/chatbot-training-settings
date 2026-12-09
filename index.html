@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chatbots · training settings</title>
+<meta name="description" content="Where each chatbot (ChatGPT, Gemini, Copilot, Claude and Vibe) lets you stop your conversations being used to train its models, what the setting does and does not do, with official sources and the date each row was checked. Updated when the tools change.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Open+Sans:wght@400;600;700&family=Roboto+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+<link rel="stylesheet" href="assets/cel/cel-chrome.css">
+<link rel="stylesheet" href="assets/page.css">
+<link rel="icon" href="assets/cel/cel-logo-cores-icon.svg" type="image/svg+xml">
+</head>
+<body>
+<!-- CeL chrome: keep these three pieces on every page (header, .cel-layout > .cel-main + #cel-aside). -->
+<header id="cel-header"></header>
+<div class="cel-layout"><div class="cel-main">
+
+<main class="wrap">
+  <section class="hero">
+    <div class="eyebrow" data-t="eyebrow"></div>
+    <h1 data-t="h1"></h1>
+    <p class="lead" data-t="lead"></p>
+  </section>
+
+  <p class="stamp" id="stamp"></p>
+
+  <h2 class="sec" data-t="sumH"></h2>
+  <div class="scroll panel-card nopad"><table class="tbl" id="sum"></table></div>
+
+  <h2 class="sec" data-t="detH"></h2>
+  <p class="muted" data-t="pickHint"></p>
+  <div class="pills" role="tablist" id="tabs"></div>
+  <section class="panel-card" id="det"></section>
+
+  <h2 class="sec" data-t="limH"></h2>
+  <section class="panel-card"><p data-t="limLead"></p><ol id="lim"></ol></section>
+
+  <h2 class="sec" data-t="instH"></h2>
+  <section class="panel-card"><p data-t="inst"></p></section>
+
+  <h2 class="sec" data-t="chgH"></h2>
+  <section class="panel-card"><ul id="chg"></ul></section>
+
+  <footer class="site">
+    <p data-t="foot"></p>
+  </footer>
+</main>
+
+</div><aside id="cel-aside"></aside></div>
+
+<script src="assets/cel/tool.js"></script>
+<script src="data/settings.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/page.js"></script>
+<script src="assets/cel/cel-chrome.js"></script>
+</body>
+</html>

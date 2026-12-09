@@ -1,0 +1,59 @@
+{
+  "version": "1.0.0",
+  "org": "ciencia-letras",
+  "copyright": "Ciência e Letras — Formação Especializada, Lda.",
+  "publisher": "Ciência e Letras",
+  "place": "Porto",
+  "community": "ciencia-letras",
+  "lab": {
+    "en": "https://ciencia-letras.github.io/#resources",
+    "pt": "https://ciencia-letras.github.io/pt/#resources"
+  },
+  "licences": {
+    "code": "MIT",
+    "content": "CC BY 4.0"
+  },
+  "type": "tool",
+  "area": "ai",
+  "language": "PT/EN",
+  "course": null,
+  "courseIds": [],
+  "disclaimer": {
+    "en": "Settings change often. Always confirm in your own account. Personal accounts only; institutional accounts follow their contract.",
+    "pt": "As definições mudam muitas vezes. Confirme sempre na sua conta. Só contas pessoais; as institucionais seguem o seu contrato."
+  },
+  "keywords": [
+    "generative AI",
+    "chatbots",
+    "privacy",
+    "data protection",
+    "model training",
+    "AI literacy",
+    "open educational resources"
+  ],
+  "doi": null,
+  "conceptDoi": null,
+  "contentScope": "texts, interface copy and data files",
+  "slug": "chatbot-training-settings",
+  "title": {
+    "en": "Where to turn off training in each chatbot",
+    "pt": "Onde desligar o treino em cada chatbot"
+  },
+  "short": {
+    "en": "Chatbots · training settings",
+    "pt": "Chatbots · definições de treino"
+  },
+  "description": {
+    "en": "Where each chatbot (ChatGPT, Gemini, Copilot, Claude and Vibe) lets you stop your conversations being used to train its models, what the setting does and does not do, with official sources and the date each row was checked. Updated when the tools change.",
+    "pt": "Onde cada chatbot (ChatGPT, Gemini, Copilot, Claude e Vibe) deixa impedir que as conversas sirvam para treinar os modelos, o que a definição faz e não faz, com as fontes oficiais e a data em que cada linha foi verificada. Atualizada quando as ferramentas mudam."
+  },
+  "authors": [
+    {
+      "given": "Mariana",
+      "family": "Canelas-Pais",
+      "affiliation": "Ciência e Letras — Formação Especializada, Lda.",
+      "orcid": "0000-0002-6487-313X"
+    }
+  ],
+  "released": "2026-12-09"
+}
