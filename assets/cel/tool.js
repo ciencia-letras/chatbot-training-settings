@@ -26,8 +26,8 @@ window.CEL_TOOL = {
   "place": "Porto",
   "url": "https://ciencia-letras.github.io/chatbot-training-settings/",
   "repo": "https://github.com/ciencia-letras/chatbot-training-settings",
-  "doi": null,
-  "conceptDoi": null,
+  "doi": "10.5281/zenodo.25018592",
+  "conceptDoi": "10.5281/zenodo.25018591",
   "lab": {
     "en": "https://ciencia-letras.github.io/#resources",
     "pt": "https://ciencia-letras.github.io/pt/#resources"
