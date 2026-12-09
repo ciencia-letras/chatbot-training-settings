@@ -29,7 +29,7 @@ window.CEL_TRAINING_SETTINGS = window.DATA = {
       checked: "2026-12-09"
     },
     {
-      id: "gemini", slide: { en: "On by default (18+). Since November, history and training are separate. With history off, chats are kept about two months.", pt: "Ligado por omissão (18+). Desde novembro, histórico e treino separados. Com o histórico desligado, guarda cerca de dois meses." }, name: "Gemini", company: "Google",
+      id: "gemini", slide: { en: "On by default for anyone aged 18 or over. Since November, history and training are separate. With history off, chats are kept about two months.", pt: "Ligado por omissão para maiores de 18 anos. Desde novembro, histórico e treino separados. Com o histórico desligado, guarda cerca de dois meses." }, name: "Gemini", company: "Google",
       path: { en: ["Settings", "Gemini History", "Chat content including text & uploads"], pt: ["Definições", "Histórico do Gemini", "Conteúdo do chat, incluindo texto e anexos"] },
       app: { en: ["Menu", "Settings", "Data & privacy", "History", "Chat content"], pt: ["Menu", "Settings", "Data & privacy", "History", "Chat content"] },
       switchName: { en: "Chat content including text & uploads", pt: "Conteúdo do chat, incluindo texto e anexos" },
