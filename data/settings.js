@@ -35,17 +35,18 @@ window.CEL_TRAINING_SETTINGS = window.DATA = {
       switchName: { en: "Chat content including text & uploads", pt: "Conteúdo do chat, incluindo texto e anexos" },
       deflt: { en: "On, for people aged 18 or over.", pt: "Ligado, a partir dos 18 anos." },
       does: {
-        en: "Since November 2026 history and training are separate: you can keep your history and still opt out of training. The training box only works while History is on. A second box covers Gemini Live audio, video and screen sharing (off by default). Google is rolling this out over several weeks, so some accounts may still show the older screens.",
-        pt: "Desde novembro de 2026 o histórico e o treino são separados: pode-se manter o histórico e recusar o treino. A caixa do treino só funciona com o Histórico ligado. Uma segunda caixa trata do áudio, vídeo e partilha de ecrã do Gemini Live (desligada por omissão). A Google está a mudar isto ao longo de várias semanas, por isso algumas contas ainda mostram os ecrãs antigos."
+        en: "Since November 2026 history and training are separate: you can keep your history and still opt out of training. The training box only works while History is on. A second box covers Gemini Live audio, video and screen sharing (off by default). Google is rolling this out over several weeks, so some accounts may still show the older screens (in Portuguese, the old setting was called «Manter Atividade»).",
+        pt: "Desde novembro de 2026 o histórico e o treino são separados: pode-se manter o histórico e recusar o treino. A caixa do treino só funciona com o Histórico ligado. Uma segunda caixa trata do áudio, vídeo e partilha de ecrã do Gemini Live (desligada por omissão). A Google está a mudar isto ao longo de várias semanas, por isso algumas contas ainda mostram os ecrãs antigos (em português, a definição antiga chamava-se «Manter Atividade»)."
       },
       history: {
-        en: "Temporary chats are not used for training. Temporary chats and chats with History off are kept about two months. Chats read by human reviewers are kept up to three years, even if you delete your history, and review continues with training off.",
-        pt: "As conversas temporárias não servem para treino. As temporárias e as feitas com o Histórico desligado ficam guardadas cerca de dois meses. As conversas lidas por revisores humanos ficam até três anos, mesmo que se apague o histórico, e a revisão continua com o treino desligado."
+        en: "With History on, chats are deleted automatically after 18 months by default (you can choose 3 or 36 months, or keep them). Temporary chats are not used for training. Temporary chats and chats with History off are kept about two months. Chats read by human reviewers are kept up to three years, even if you delete your history, and review continues with training off.",
+        pt: "Com o Histórico ligado, as conversas apagam-se sozinhas ao fim de 18 meses por omissão (pode-se escolher 3 ou 36 meses, ou guardar sempre). As conversas temporárias não servem para treino. As temporárias e as feitas com o Histórico desligado ficam guardadas cerca de dois meses. As conversas lidas por revisores humanos ficam até três anos, mesmo que se apague o histórico, e a revisão continua com o treino desligado."
       },
       imgs: [{ src: "img/gemini-web.png", en: "Gemini on the web, «Gemini History» with the training block. Captured 01/12/2026.", pt: "Gemini na web, «Histórico do Gemini» com o bloco do treino. Captura de 01/12/2026." }],
       sources: [
         { url: "https://blog.google/innovation-and-ai/products/gemini-app/updated-controls/", label: { en: "Google blog, 16/11/2026", pt: "Blogue da Google, 16/11/2026" }, quote: "New settings let you keep your Gemini chat history, while opting out of generative AI model training." },
         { url: "https://support.google.com/gemini/answer/13594961?hl=en", label: { en: "Gemini Apps Privacy Hub", pt: "Central de privacidade das apps Gemini" }, quote: "Temporary chats and chats you have when your History setting is off are retained with your account for around two months" },
+        { url: "https://support.google.com/gemini/answer/13594961?hl=pt", label: { en: "Gemini Apps Privacy Hub, Portuguese (auto-delete)", pt: "Centro de Privacidade das Apps Gemini (eliminação automática)" }, quote: "predefinição de 18 meses para 3 meses, 36 meses ou indefinidamente" },
         { url: "https://support.google.com/gemini/answer/13594961?hl=en", label: { en: "Gemini Apps Privacy Hub (human review)", pt: "Central de privacidade das apps Gemini (revisão humana)" }, quote: "Reviewed chats are retained for up to three years." }
       ],
       checked: "2026-12-09"
@@ -86,13 +87,14 @@ window.CEL_TRAINING_SETTINGS = window.DATA = {
         pt: "Desligado, as conversas e as sessões de programação novas não servem para treino. O que já entrou num treino em curso fica lá. O feedback (polegar para cima ou para baixo) pode ser usado na mesma."
       },
       history: {
-        en: "There is no history switch. Incognito chats (ghost icon) are not saved in the history or used for training, and are kept 30 days. With training on, data may be kept up to 5 years; with it off, 30 days. Chats flagged for safety are kept up to 2 years.",
-        pt: "Não há interruptor de histórico. As conversas anónimas (ícone do fantasma) não ficam no histórico nem servem para treino, e ficam guardadas 30 dias. Com o treino ligado, os dados podem ficar até 5 anos; desligado, 30 dias. As conversas assinaladas por segurança ficam até 2 anos."
+        en: "There is no history switch. Incognito chats (ghost icon) are not saved in the history or used for training, and are kept 30 days. With training on, data may be kept up to 5 years; with it off, 30 days. Deleted chats leave the history at once and the servers within 30 days. Chats flagged for safety are kept up to 2 years.",
+        pt: "Não há interruptor de histórico. As conversas anónimas (ícone do fantasma) não ficam no histórico nem servem para treino, e ficam guardadas 30 dias. Com o treino ligado, os dados podem ficar até 5 anos; desligado, 30 dias. As conversas apagadas saem logo do histórico e dos servidores em 30 dias. As conversas assinaladas por segurança ficam até 2 anos."
       },
       imgs: [{ src: "img/claude-web.png", en: "Claude on the web, Settings › Privacy (switch off; interface in Brazilian Portuguese). Captured 18/11/2026.", pt: "Claude na web, Configurações › Privacidade (interruptor desligado; interface em português do Brasil). Captura de 18/11/2026." }],
       sources: [
         { url: "https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings", label: { en: "Anthropic Privacy Center, change the model improvement setting", pt: "Centro de privacidade da Anthropic, mudar a definição de treino" }, quote: "If you decide to turn off the model training setting, we will not use any new chats and coding sessions you have with Claude for future model training." },
         { url: "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data", label: { en: "Anthropic Privacy Center, how long data is kept", pt: "Centro de privacidade da Anthropic, quanto tempo se guardam os dados" }, quote: "we may retain your data in a de-identified format for up to 5 years in our model training pipelines." },
+        { url: "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data", label: { en: "Anthropic Privacy Center, deleting a chat", pt: "Centro de privacidade da Anthropic, apagar uma conversa" }, quote: "Deleted from our back-end storage systems within 30 days" },
         { url: "https://support.claude.com/en/articles/12260368-use-incognito-chats", label: { en: "Claude Help, incognito chats", pt: "Ajuda do Claude, conversas anónimas" }, quote: "Incognito chats are not used for training." }
       ],
       checked: "2026-12-09"
